@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Yes or No Tarot</string>
+    <string name="deck_screen_title">Yes or No Tarot</string>
+    <string name="draw_card_button">Draw a Card</string>
+    <string name="result_screen_title">Your Result</string>
+    <string name="about_title">About</string>
+    <string name="disclaimer_title">Disclaimer</string>
+    <string name="disclaimer_text">For entertainment purposes only.</string>
+    <string name="go_back">Go Back</string>
+    <string name="draw_again">Draw Again</string>
+    <string name="upright">Upright (YES)</string>
+    <string name="reversed">Reversed (NO)</string>
+</resources>
